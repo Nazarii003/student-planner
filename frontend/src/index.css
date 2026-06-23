@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* base style for the entire application */
+body {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+/* On mobile screens, hiding the side menu,
+Editor.js automatically shows it from the bottom on click */
+@media (max-width: 768px) {
+  .ce-toolbar__actions {
+    display: none !important;
+  }
+}
+
+/* Green text highlighter */
+.cdx-marker {
+  background: rgba(222, 255, 154, 0.3) !important;
+}
+
+/* Inline code is dark */
+.ce-inline-code {
+  background-color: #2a2a2a !important;
+  color: #DEFF9A !important;
+  border: 1px solid #444 !important;
+}
+
+/* =========================================
+   Сustom EDITOR.JS styling
+========================================= */
+
+/* 1. Code block styling (CodeTool) */
+.ce-code__textarea {
+  background-color: #121212 !important;
+  color: #DEFF9A !important;
+  border: 1px solid #374151 !important;
+  border-radius: 0.75rem !important;
+  padding: 1rem !important;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+  font-size: 0.875rem !important;
+  line-height: 1.5 !important;
+}
+.ce-code__textarea:focus {
+  border-color: #DEFF9A !important;
+  outline: none !important;
+}
+
+/* 2. Converting Delimiter (***) To Line */
+.ce-delimiter {
+  line-height: 0 !important;
+}
+.ce-delimiter::before {
+  content: "" !important;
+  display: block !important;
+  width: 100% !important;
+  height: 1px !important;
+  background-color: #374151 !important;
+  margin: 2rem 0 !important;
+}
+
+/* 3. Fixing blank text in the table menu */
+.tc-popover__item-label {
+  color: #1a1a1a !important; 
+  font-weight: 500 !important;
+}
+.tc-popover__item-icon {
+  color: #1a1a1a !important;
+}
+.tc-popover__item-icon svg {
+  fill: #1a1a1a !important;
+}
+.tc-popover__item:hover {
+  background-color: #f3f4f6 !important; 
+}

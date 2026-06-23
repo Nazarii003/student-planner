@@ -1,0 +1,18 @@
+# Системні файли MacOS
+.DS_Store
+
+# Файли зі секретними ключами
+.env
+
+# Віртуаьне середовище Python (Back End)
+.venv/
+__pycache__/
+*.pyc
+
+# Залежності Node.js (Front End)
+node_modules/
+
+firebase-credentials.json
+
+# Збірка React (Vite)
+dist/
